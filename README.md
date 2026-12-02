@@ -1,106 +1,137 @@
-<h1 align="center">Hi 👋, I'm Omkar Sawant</h1>
-<h3 align="center">A passionate Full-stack web developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=omsawant2601&label=Profile%20views&color=0e75b6&style=flat" alt="omsawant2601" /> </p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:071A2B,50:123C69,100:2E9EF7&text=OMKAR%20SAWANT&fontColor=EAF6FF&fontSize=42&fontAlignY=38&desc=Java%20Developer%20%7C%20Full-Stack%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" alt="Omkar Sawant profile banner"/>
 
+<br/>
 
-- 🌱 I’m currently learning **Java Full Stack Development**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=55C2FF&center=true&vCenter=true&width=720&height=45&lines=Java+%7C+Spring+Boot+%7C+React;Building+practical+software+for+real+workflows;REST+APIs+%7C+PostgreSQL+%7C+RAG;Learning+by+building%2C+improving+with+every+commit" alt="Animated developer tagline"/>
 
-- 📫 How to reach me **omkarsawant428@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/omkar-sawant-a8aa40323" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="omkarsawant" height="30" width="40" /></a>
-<a href="https://www.facebook.com/profile.php?id=100068866622105" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="omkarsawant" height="30" width="40" /></a>
-<a href="https://instagram.com/om.kar_026" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="om.kar_026" height="30" width="40" /></a>
+<p>
+  <a href="https://github.com/omsawant2601"><img src="https://img.shields.io/badge/GitHub-omsawant2601-0B1220?style=flat-square&logo=github" alt="GitHub"/></a>
+  <a href="mailto:omkarsawant428@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0EA5E9?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/omsawant2601"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
+</div>
 
-  <!-- MERN Stack -->
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
+---
+
+## About
+
+I'm a Computer Engineering student and software developer from Maharashtra, India, focused on **Java backend development and full-stack applications**.
+
+I enjoy turning real-world workflows into reliable software — from patient and appointment management to inventory systems and AI-powered codebase exploration.
+
+- **Backend:** Java, Spring Boot, REST APIs, JDBC, Hibernate
+- **Frontend:** React.js, JavaScript, HTML, CSS, Tailwind CSS
+- **Databases:** PostgreSQL, MySQL, MongoDB
+- **Currently focused on:** Spring Boot, system design fundamentals, and Data Structures & Algorithms
+- **Development mindset:** readable code, practical features, and continuous improvement
+
+---
+
+## Technology Stack
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <strong>Backend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=java,spring,nodejs" alt="Java Spring Node.js"/>
+    <br/>Java · Spring Boot · REST
+    </td>
+    <td align="center" width="33%">
+      <strong>Frontend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind" alt="React JavaScript HTML CSS Tailwind"/>
+      <br/>React · JavaScript · UI
+    </td>
+    <td align="center" width="33%">
+      <strong>Database & Tools</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,vscode" alt="PostgreSQL MySQL MongoDB Git GitHub VS Code"/>
+      <br/>SQL · Git · GitHub
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏥 Patient Management System</h3>
+      <p>A full-stack application focused on organizing patient information and management workflows.</p>
+      <p><sub>Java · Spring Boot · React · PostgreSQL</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🦷 Dental Clinic Website</h3>
+      <p>A clinic web platform with appointment booking, patient-facing pages, and administration workflows.</p>
+      <p><sub>React · JavaScript · Supabase</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 RepoLens — RAG Codebase Assistant</h3>
+      <p>A GitHub-connected assistant that helps explore repositories using retrieval-augmented generation and cited code context.</p>
+      <p><sub>Next.js · Spring Boot · PostgreSQL/pgvector · RAG</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Inventory Management System</h3>
+      <p>A Java application for inventory tracking and retail billing, built around core business operations.</p>
+      <p><sub>Java · JDBC · MySQL</sub></p>
+      <a href="https://github.com/omsawant2601/retail-billing-inventory-management">View repository ↗</a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/omsawant2601?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-All%20Repositories-123C69?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/>
   </a>
-
-  <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  </a>
-
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>
-
-  <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="tailwindcss" width="40" height="40"/>
-  </a>
-
-  <!-- Java Full Stack -->
-  <a href="https://www.java.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-
-  <!-- Python Technologies -->
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/>
-  </a>
-
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  </a>
-
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
-  </a>
-
-  <!-- Remaining -->
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/>
-  </a>
-
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-
-  <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-  </a>
-
 </p>
 
+---
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=omsawant2601&show_icons=true&locale=en&layout=compact" alt="omsawant2601" /></p>
+## GitHub Activity
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=omsawant2601&show_icons=true&locale=en" alt="omsawant2601" /></p> -->
+<div align="center">
+
+<p align="center">
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=omsawant2601&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" /> -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=omsawant2601&theme=tokyonight&hide_border=true" width="48%" />
+</p>
+<br/>
+
+<!-- <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=omsawant2601&bg_color=00000000&color=55C2FF&line=2E9EF7&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/> -->
+
+</div>
+
+---
+
+## Contribution 
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/omsawant2601/omsawant2601/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Building. Learning. Shipping.
+
+<a href="https://github.com/omsawant2601">
+  <img src="https://img.shields.io/badge/Let's%20connect-GitHub-0B1220?style=for-the-badge&logo=github" alt="Connect on GitHub"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:2E9EF7,100:071A2B&section=footer" alt="Footer wave"/>
+
+</div>
