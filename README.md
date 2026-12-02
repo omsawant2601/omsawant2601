@@ -9,7 +9,7 @@
 <p>
   <a href="https://github.com/omsawant2601"><img src="https://img.shields.io/badge/GitHub-omsawant2601-0B1220?style=flat-square&logo=github" alt="GitHub"/></a>
   <a href="mailto:omkarsawant428@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0EA5E9?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://linkedin.com/in/omsawant2601"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/omkar-sawant-a8aa40323"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 </div>
